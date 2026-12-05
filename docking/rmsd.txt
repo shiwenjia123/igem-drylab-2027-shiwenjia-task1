@@ -1,0 +1,4 @@
+Top pose versus crystal E20, 28 heavy atoms, no alignment
+Atom-name RMSD = 0.3411 A
+Symmetry-corrected RMSD = 0.3411 A
+Graph automorphisms tested = 4
